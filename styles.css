@@ -106,9 +106,13 @@ p + p { margin-top: 12px; }
 .card h3 { margin-top: 0; }
 .card p { color: var(--muted); }
 
-.reflection-card { cursor: pointer; transition: transform 0.15s, box-shadow 0.15s; text-align: left; font: inherit; color: inherit; }
+.reflection-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
 .reflection-card:hover { transform: translateY(-4px); box-shadow: 0 14px 34px rgba(190, 150, 30, 0.22); border-color: var(--yellow-dark); }
-.reflection-card .read-more { display: inline-block; margin-top: 14px; color: var(--accent); font-weight: 600; }
+.reflection-card .read-more { margin-top: auto; padding-top: 14px; }
 
 .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
 .tag {
