@@ -140,7 +140,8 @@ p + p { margin-top: 12px; }
 
 /* ===== NEXT STEPS ===== */
 .action-list { padding-left: 20px; }
-.action-list li { margin-bottom: 8px; }
+.action-list li { margin-bottom: 18px; }
+.action-list li p { margin-top: 4px; color: var(--muted); }
 
 /* ===== CONTACT / FOOTER ===== */
 .contact-links { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
