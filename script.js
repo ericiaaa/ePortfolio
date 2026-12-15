@@ -60,7 +60,7 @@ const vsks = [
 const reflections = [
   {
     id: "ifs-bsc",
-    title: "Work Attachment: IFS Capital (Balanced Scorecard Web App)",
+    title: "Work Attachment: IFS Capital Limited",
     type: "Non-academic",
     vsks: ["Lifelong Learning", "Resilience & Adaptability", "Digital Literacy"],
     summary: `Digitising an Excel-based Balanced Scorecard process into an internal web application as an HR Tech Intern.`,
@@ -114,24 +114,36 @@ const reflections = [
   },
   {
     id: "yonsei",
-    title: "Summer School at Yonsei University, South Korea",
+    title: "Yonsei International Summer School (YISS)",
     type: "Non-academic",
-    vsks: ["Resilience & Adaptability"],
-    summary: `Six weeks studying and living independently in a new academic and cultural environment.`,
-    context: `In 2025, I attended a six-week summer school programme at Yonsei University in South Korea.`,
-    concept: `[TODO: what module or subject did you take at Yonsei? Name one idea you learned there.]`,
-    application: `I adjusted to a different academic environment and teaching style while managing my daily life independently in a foreign country, and formed friendships with students from different backgrounds. [TODO: add ONE specific moment where you had to adapt.]`,
-    learning: `Being in an unfamiliar environment made me more open to new experiences and more confident interacting with people beyond my usual surroundings.`,
-    vskLink: `Resilience & Adaptability: adjusting my approach when circumstances change.`,
+    vsks: ["Resilience & Adaptability", "Lifelong Learning"],
+    summary: `Six weeks in Seoul studying how the Korean Wave shapes international consumer behaviour.`,
+    context: `In 2025, I attended a six-week summer school programme at Yonsei University in South Korea, where I took a course titled K-Wave in International Consumer Insight. The programme gave me the opportunity to experience a different academic environment, meet students from different backgrounds and live overseas independently for the first time.`,
+    concept: `The course introduced consumer behaviour and branding frameworks, including the Means-End Chain Model, which links a brand's attributes to the benefits consumers experience and the personal values they associate with them, as well as Maslow's Hierarchy of Needs, the FCB Grid and Brand Personality. These frameworks helped me understand how brands influence consumer perceptions, motivations and emotional connections.`,
+    application: [
+      `For our final group presentation, we chose K-pop and focused on SHINee. We applied the Means-End Chain Model to explore why fans connect with the group. Our analysis found that attributes such as their music, performances and personalities create feelings of entertainment, nostalgia and emotional fulfilment. We also recognised how their friendship, support for one another and connection with Shawols create a sense of unity and emotional support.`,
+      `I found the emotional consequences particularly meaningful because they showed me how a brand can become more than something consumers enjoy. It can also become a source of comfort and emotional connection. My contributions included developing the brand touchpoint matrix and brand engagement section.`,
+      `Outside the coursework, the classes involved more group discussions and activities compared with my ICT classes at SUSS. This gave me opportunities to exchange ideas and learn from students with different disciplines and perspectives.`,
+    ],
+    learning: [
+      `One of the biggest challenges I faced was moving into the dormitory. As it was my first time living overseas without my parents, I initially felt anxious about navigating an unfamiliar environment. I had to find my way around campus, understand how the facilities worked and manage my daily responsibilities. Even something as simple as doing laundry became a challenge because the instructions were in Korean, and I barely knew anyone apart from my roommate.`,
+      `Instead of relying on others to figure things out for me, I translated the instructions myself and observed how other students did their laundry. Through this, I gradually learnt how to use the facilities and manage my own routine. It taught me to be resourceful and find ways to overcome unfamiliar situations, even when I initially felt uncertain.`,
+      `As the programme went on, I also became more comfortable exploring places, having meals and carrying out daily activities on my own. I realised that independence was not simply about being physically away from my parents, but also about learning to take responsibility and trust myself to handle everyday challenges.`,
+      `Living alongside people of different nationalities and studying in a different academic environment also exposed me to perspectives and experiences beyond what I was familiar with. Overall, the programme helped me become more independent, open-minded and confident in stepping outside my comfort zone.`,
+    ],
+    vskLink: [
+      `Resilience & Adaptability: I developed this competency when adjusting to an unfamiliar living environment and overcoming the initial anxiety of managing things independently. Rather than allowing the language barrier and unfamiliar routines to discourage me, I found ways to understand the instructions and learn by observing others. This taught me to remain resourceful and adapt when faced with situations outside my comfort zone. I can carry this confidence into future situations where I need to navigate unfamiliar environments or take on new responsibilities.`,
+      `Lifelong Learning: I developed this competency by remaining open to learning beyond my ICT studies and familiar academic environment. Through the six-week course, I explored business and consumer behaviour concepts, while adapting to a different learning environment encouraged me to participate in more group discussions and learn through exchanging ideas. Interacting with international students also exposed me to different ways of thinking. I learnt that broadening my knowledge means being willing to step into unfamiliar environments, listen to others, consider perspectives beyond my own and learn from different experiences.`,
+    ],
     artefacts: [
-        { src: "assets/images/yonsei_grad.jpg", caption: "Completing Yonsei University's six-week summer school programme in 2025, my first time studying and living independently overseas." },
-        { src: "assets/images/yonsei_prof.jpg", caption: "With Professor [name], who taught [module]. Adjusting to [a specific difference in teaching style] pushed me to [what you did differently]." },
+      { src: "assets/images/yonsei_grad.jpg", caption: "Completing Yonsei University's six-week summer school programme in 2025, my first time studying and living independently overseas." },
+      { src: "assets/images/yonsei_prof.jpg", caption: "With Professor Cham, who taught K-Wave in International Consumer Insight." },
     ],
   },
 ];
 
 // ---------- Connections: themes linking reflections (Distinction section) ----------
-// Drafted from your essays. Edit freely.
+
 const connections = [
   {
     theme: "Bridging business and technology",
