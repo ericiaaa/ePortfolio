@@ -124,7 +124,7 @@ const reflections = [
     learning: `Being in an unfamiliar environment made me more open to new experiences and more confident interacting with people beyond my usual surroundings.`,
     vskLink: `Resilience & Adaptability: adjusting my approach when circumstances change.`,
     artefacts: [
-        { src: "assets/images/yonsei_grad.JPG", caption: "Completing Yonsei University's six-week summer school programme in 2025, my first time studying and living independently overseas." },
+        { src: "assets/images/yonsei_grad.jpg", caption: "Completing Yonsei University's six-week summer school programme in 2025, my first time studying and living independently overseas." },
         { src: "assets/images/yonsei_prof.jpg", caption: "With Professor [name], who taught [module]. Adjusting to [a specific difference in teaching style] pushed me to [what you did differently]." },
     ],
   },
