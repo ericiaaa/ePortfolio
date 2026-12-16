@@ -14,7 +14,7 @@ const vsks = [
     id: "lifelong-learning",
     name: "Lifelong Learning",
     summary: `Taking responsibility for my own learning, in and beyond the classroom.`,
-    related: ["ict246", "ifs-bsc"], // reflection ids shown as links at the bottom of the essay
+    related: ["yonsei", "ifs-bsc"], // reflection ids shown as links at the bottom of the essay
     essay: [
       `My journey into Information and Communication Technology (ICT) has taught me the importance of taking responsibility for my own learning. Coming from a business background, I initially found the transition into a more technical field challenging. I was accustomed to approaching problems from a business perspective, so learning to think computationally required me to adjust the way I understood and approached problems.`,
       `This became particularly apparent when I started my first module at SUSS, ICT246 Operating Systems. During the first lesson, I struggled to understand many of the concepts being introduced. Rather than allowing myself to fall behind, I made an effort to revisit the course materials and seek help from my classmates when I encountered difficulties. By reviewing the content and discussing concepts with others, I gradually developed a better understanding of the subject. This experience taught me that learning does not always happen immediately and that I need to identify and adjust my learning strategies according to the challenges I face.`,
@@ -27,7 +27,7 @@ const vsks = [
     id: "resilience-adaptability",
     name: "Resilience & Adaptability",
     summary: `Stepping outside my comfort zone and adjusting to unfamiliar situations.`,
-    related: ["ict246", "ifs-bsc", "yonsei"],
+    related: ["dancex", "ifs-bsc", "yonsei"],
     essay: [
       `Throughout my studies and work experiences, I have learnt that being adaptable means being willing to step outside my comfort zone and adjust to unfamiliar situations. My transition from a business background into ICT was one of the first experiences that challenged me to develop this quality.`,
       `When I first started studying ICT at SUSS, I found it difficult to adjust to the technical and computational way of thinking required by my modules. I struggled particularly with my first module, ICT246 Operating Systems, as many of the concepts were unfamiliar to me. Instead of giving up when I could not understand the material immediately, I took the time to revisit the lessons and seek clarification from classmates. This experience taught me to be patient with myself and persistent when learning something unfamiliar.`,
@@ -100,17 +100,25 @@ const reflections = [
     artefacts: [{ src: "", caption: "[Screenshot of your Tableau dashboard]" }],
   },
   {
-    id: "ict246",
-    title: "ICT246: Operating Systems",
-    type: "Academic",
-    vsks: ["Lifelong Learning", "Resilience & Adaptability"],
-    summary: `My first SUSS module, and the shift from a business mindset to computational thinking.`,
-    context: `ICT246 Operating Systems was my first module at SUSS. Coming from a business background, I struggled to understand many of the concepts introduced in the first lesson.`,
-    concept: `[TODO: name ONE operating systems concept you found hard at first (e.g. process scheduling, memory management, deadlocks) and explain it in 1–2 sentences.]`,
-    application: `I revisited the course materials and discussed concepts with classmates until they made sense. I later used the same approach at IFS when learning React and PostgreSQL on my own.`,
-    learning: `Learning does not always happen immediately. I need to identify and adjust my learning strategies according to the challenges I face.`,
-    vskLink: `Lifelong Learning and Resilience & Adaptability: being patient with myself and persistent when learning something unfamiliar.`,
-    artefacts: [{ src: "", caption: "[Optional: notes, diagram or assignment screenshot]" }],
+    id: "dancex",
+    title: "Dance(X) KDC",
+    type: "Non-academic",
+    vsks: ["Resilience & Adaptability"],
+    summary: `Adapting to different people and learning paces as an IC in SUSS's K-pop dance club.`,
+    context: `During my time at SUSS, I was actively involved in Dance(X) KDC, where I participated in weekly dance practices, performance preparations and worked with different groups to produce dance covers. Through these experiences, I had opportunities to meet and collaborate with people from different academic years and backgrounds. I also took on the role of an IC, where I was responsible for coordinating performance outfits, maintaining dance cleanliness, arranging schedules and communicating with the club's EXCO members.`,
+    application: [
+      `Being involved in KDC taught me that working with different people requires patience, understanding and adaptability. Everyone has different learning styles, abilities and paces, which can sometimes make it challenging to work towards a common goal, especially when preparing for performances within a limited timeframe.`,
+      `One experience that stood out to me was working with a group of members who were completely new to dancing. Despite being receptive to feedback from our instructors and coaches, they found it difficult to apply and retain corrections, which affected the group's progress. With only a few practice sessions remaining, my dance IC and I realised that repeatedly going through the same movements was not helping the members improve as effectively as we had hoped. We therefore changed our approach by getting them to recall the choreography and verbally explain how each movement should be executed. This encouraged them to practise more consciously at home and made our subsequent practice sessions more efficient.`,
+    ],
+    learning: [
+      `Through experiences like this, I gradually learnt that being an IC was not simply about making arrangements and ensuring that everyone was prepared for performances. It also meant understanding the people I was working with and recognising that different situations required different approaches. I became more patient when working with others, more mindful of how I communicated and more willing to adjust my expectations and methods to help the group progress.`,
+      `KDC also helped me develop greater maturity and confidence in taking on responsibilities. Balancing performance preparations, coordinating with members and communicating with the club's EXCO required me to be more organised and accountable. I learnt to take ownership of my responsibilities while recognising the importance of working together with others rather than trying to manage everything on my own.`,
+    ],
+    vskLink: `Resilience & Adaptability: My involvement in KDC developed my ability to adapt to different people and situations. Through working with members who had varying levels of dance experience, I learnt to be more patient and flexible rather than expecting everyone to learn or progress at the same pace. Taking on the role of an IC also taught me to manage responsibilities, respond to challenges and adjust my approach when things did not go as planned. These experiences have shaped how I approach teamwork and leadership, reminding me that achieving a common goal requires an understanding of others and a willingness to adapt along the way.`,
+    artefacts: [
+      { src: "assets/images/cgig.jpg", caption: "Performance for Student Life Fair in Jan 2025" },
+      { src: "assets/images/jas.jpg", caption: "Performance for Amid the Noise Production in Sep 2023" },
+    ],
   },
   {
     id: "yonsei",
@@ -153,7 +161,7 @@ const connections = [
   {
     theme: "Learning beyond my comfort zone",
     text: `The same pattern shows up in very different settings: struggling with unfamiliar concepts in ICT246, teaching myself React and PostgreSQL at IFS, and adjusting to a new country and teaching style at Yonsei. Each time, I adjusted my approach instead of waiting for the situation to become familiar. [TODO: one sentence on how the strategy you learned in ICT246 helped you in the later situations.]`,
-    links: ["ict246", "ifs-bsc", "yonsei"],
+    links: ["dancex", "ifs-bsc", "yonsei"],
   },
 ];
 
