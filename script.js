@@ -14,7 +14,7 @@ const vsks = [
     id: "lifelong-learning",
     name: "Lifelong Learning",
     summary: `Taking responsibility for my own learning, in and beyond the classroom.`,
-    related: ["yonsei", "ifs-bsc"], 
+    related: ["yonsei", "ifs-bsc", "core-curriculum"], 
     essay: [
       `My journey into Information and Communication Technology (ICT) has taught me the importance of taking responsibility for my own learning. Coming from a business background, I initially found the transition into a more technical field challenging. I was accustomed to approaching problems from a business perspective, so learning to think computationally required me to adjust the way I understood and approached problems.`,
       `This became particularly apparent when I started my first module at SUSS, ICT246 Operating Systems. During the first lesson, I struggled to understand many of the concepts being introduced. Rather than allowing myself to fall behind, I made an effort to revisit the course materials and seek help from my classmates when I encountered difficulties. By reviewing the content and discussing concepts with others, I gradually developed a better understanding of the subject. This experience taught me that learning does not always happen immediately and that I need to identify and adjust my learning strategies according to the challenges I face.`,
@@ -27,7 +27,7 @@ const vsks = [
     id: "resilience-adaptability",
     name: "Resilience & Adaptability",
     summary: `Stepping outside my comfort zone and adjusting to unfamiliar situations.`,
-    related: ["dancex", "ifs-bsc", "yonsei"],
+    related: ["dancex", "ifs-bsc", "yonsei", "core-curriculum"],
     essay: [
       `Throughout my studies and work experiences, I have learnt that being adaptable means being willing to step outside my comfort zone and adjust to unfamiliar situations. My transition from a business background into ICT was one of the first experiences that challenged me to develop this quality.`,
       `When I first started studying ICT at SUSS, I found it difficult to adjust to the technical and computational way of thinking required by my modules. I struggled particularly with my first module, ICT246 Operating Systems, as many of the concepts were unfamiliar to me. Instead of giving up when I could not understand the material immediately, I took the time to revisit the lessons and seek clarification from classmates. This experience taught me to be patient with myself and persistent when learning something unfamiliar.`,
@@ -41,7 +41,7 @@ const vsks = [
     id: "digital-literacy",
     name: "Digital Literacy",
     summary: `Applying technology to practical needs, and choosing the right tools for the job.`,
-    related: ["ifs-bsc", "ict381", "anl201"],
+    related: ["ifs-bsc", "ict381"],
     essay: [
       `My studies in Information and Communication Technology have helped me understand that digital literacy involves more than knowing how to use software or write code. It also involves recognising how technology can be applied to address practical needs, selecting appropriate tools and understanding how different components work together to create a useful solution.`,
       `One experience that allowed me to apply this understanding was my internship at IFS Capital Limited. I was given the opportunity to develop an internal web application to digitise the company's Balanced Scorecard (BSC) process, which previously relied on Excel. The BSC is a strategic management framework that evaluates organisational performance across four perspectives: financial, customer, internal business processes, and learning and growth. My business background helped me understand the purpose of the framework, while my ICT knowledge allowed me to translate the process into a web-based application.`,
@@ -107,17 +107,40 @@ const reflections = [
     artefacts: [{ src: "", caption: "[Architecture diagram or screenshot of the app / Jenkins pipeline]" }],
   },
   {
-    id: "anl201",
-    title: "ANL201: Tableau Data Visualisation Project",
+    id: "core-curriculum",
+    title: "Learning Beyond the Classroom",
     type: "Academic",
-    vsks: ["Digital Literacy"],
-    summary: `Presenting data visually in Tableau to make information easier to interpret.`,
-    context: `For ANL201, I worked independently on a data visualisation project using Tableau.`,
-    concept: `Data visualisation: presenting data in a visual format so that information is easier to interpret. [TODO: name one specific technique you used, e.g. choosing a chart type to suit the question, or building a dashboard.]`,
-    application: `[TODO: where you used this outside the module. For example, did it shape how you displayed BSC results for upper management at IFS?]`,
-    learning: `I recognised that digital tools are useful not only for building applications, but also for analysing information and communicating insights.`,
-    vskLink: `Digital Literacy: using digital tools to analyse and communicate information, not just to build software.`,
-    artefacts: [{ src: "", caption: "[Screenshot of your Tableau dashboard]" }],
+    vsks: ["Lifelong Learning", "Resilience & Adaptability"],
+    summary: `Ecosystem restoration in Krabi and sustainability workshops for seniors with City Sprouts, learning far outside my ICT discipline.`,
+    context: [
+      `Throughout my studies at SUSS, the Core Curriculum provided opportunities for me to explore areas beyond my main discipline of Information and Communication Technology. Through different forms of experiential and community-based learning, I was exposed to unfamiliar environments, social issues and groups of people. Two experiences that left a particularly strong impression on me were NIE351 Interdisciplinary Global Learning and NIE301 Learning with Communities.`,
+      `For NIE351, I participated in an overseas learning experience in Krabi, Thailand, which focused on community-based ecosystem restoration and the role of local communities in conservation efforts. For NIE301, I worked with City Sprouts on a community project called "Grow, Nourish and Sustain", which aimed to address food security issues in Singapore by empowering seniors to adopt sustainable practices.`,
+      `Although these experiences focused on different areas, both allowed me to step beyond my technical background and learn through direct engagement with the environment and the community.`,
+    ],
+    application: [
+      `During the NIE351 trip to Krabi, we participated in various fieldwork activities to understand different ecosystems, including mangroves, seagrass and coral reefs. We planted mangrove seedlings, kayaked through mangrove forests to observe the different mangrove species and wildlife, and walked through the mangroves to understand their ecological environment. We also went snorkelling to observe the condition of coral reefs and conducted water clarity tests to assess whether the conditions were suitable for seagrass and dugongs.`,
+      `One aspect that stood out to me was seeing how organisations such as NatureMind-Ed worked alongside local communities to restore and protect these ecosystems. Being able to participate in the restoration activities and observe the effort involved gave me a better appreciation of how environmental conservation requires both ecological knowledge and active community involvement.`,
+      `For NIE301, my group collaborated with City Sprouts to organise two days of workshops for seniors interested in gardening and sustainable practices. Our workshops consisted of three main activities: an eco-enzyme workshop, an edible garden workshop and a soil inoculant workshop. We were responsible for preparing the materials and facilitating the activities, with guidance and resources provided by City Sprouts mentors.`,
+      `My role was mainly to support the workshop facilitation. While my groupmates conducted the presentations and guided the activities, I observed the participants and assisted seniors who had difficulties following the instructions or completing the activities. I also took photographs to document the workshops.`,
+      `One challenge was that gardening and food sustainability were unfamiliar subjects to me as an ICT student. Since we were responsible for conducting the workshops, we had to ensure that the information we shared was accurate and understandable. To prepare ourselves, we conducted independent research online and practised the activities beforehand. For example, soil inoculant was something we were initially unfamiliar with, so we experimented with making it ourselves at home and prepared samples to ensure that the activity could be carried out successfully. Whenever we had doubts about the information we found, we approached the City Sprouts mentors to verify our understanding.`,
+    ],
+    learning: [
+      `One of my biggest takeaways from these experiences was realising that learning is not restricted to my academic discipline. Although I was studying Information and Communication Technology, both experiences required me to engage with subjects outside my area of expertise. In Krabi, I gained firsthand exposure to environmental conservation and ecosystem restoration, while the City Sprouts project required me to learn about gardening and food sustainability so that I could contribute meaningfully to the workshops. These experiences reinforced my belief that knowledge is accessible beyond what we study in school, as long as we are willing to put in the effort to research, practise and learn. At the same time, I learnt that having access to information comes with the responsibility of verifying its accuracy before applying or sharing it with others.`,
+      `The Krabi experience also challenged me personally. Although the overseas learning experience was a mandatory component of NIE351, I participated without any friends accompanying me. As someone who is more introverted and finds it difficult to initiate conversations with unfamiliar people, I was initially nervous and anxious, especially when many of the other students seemed to already know one another. However, I did not want this to prevent me from enjoying the experience. I gradually pushed myself to step outside my comfort zone by initiating conversations and making friends on the plane and at the airport. This helped me become more comfortable interacting with others throughout the trip.`,
+      `Looking back, I realised that this experience also played a part in how I interacted with people in subsequent environments. For instance, during my internship, I found myself more comfortable approaching and interacting with other interns, even when they were from different departments. Although the trip did not completely change my personality, it helped me become more willing to take the initiative when meeting unfamiliar people.`,
+      `Another important takeaway from Krabi was developing a greater awareness of environmental responsibility. Seeing the condition of the ecosystems firsthand and witnessing the efforts of NatureMind-Ed and local communities made me realise that conservation is not only about preventing further environmental damage, but also about restoring ecosystems that have already been affected. I also came to appreciate that contributing to conservation does not necessarily require participating in large-scale projects or being part of an organisation. Small, everyday actions by individuals can also contribute towards protecting and restoring the environment.`,
+      `Through the City Sprouts project, I also gained a better appreciation of the responsibility involved in community engagement. Although we were not experts in gardening or food sustainability, we were entrusted with sharing information and facilitating activities for the seniors. This taught me the importance of being adequately prepared, acknowledging the limits of my own knowledge and seeking guidance when necessary. I realised that contributing to a community does not always mean having all the answers, but also being willing to learn and making an effort to share what I have learnt responsibly.`,
+      `Overall, these experiences showed me that personal development does not always come from major changes in how I think or behave. Sometimes, it comes from gradually becoming more comfortable with unfamiliar situations, taking responsibility when faced with new challenges and recognising that there is always something to learn from the people and environments around me.`,
+    ],
+    vskLink: [
+      `Lifelong Learning: I demonstrated lifelong learning by actively exploring subjects beyond my ICT background. Through the fieldwork in Krabi, I gained firsthand exposure to ecosystem restoration and environmental conservation. For the City Sprouts project, I independently researched and experimented with unfamiliar gardening concepts before facilitating the workshops. These experiences reinforced my belief that learning is not limited to what is taught in school, but also depends on my willingness to seek out new knowledge and apply it in different situations.`,
+      `Resilience & Adaptability: I developed this competency through stepping outside my comfort zone during the overseas learning experience in Krabi. Despite initially feeling anxious about travelling without familiar friends, I took the initiative to approach unfamiliar people and build new friendships. This gradually made me more comfortable interacting with people I did not know, which I was also able to carry into my subsequent internship experience. Both experiences also required me to adapt to unfamiliar environments and responsibilities, whether navigating a new social environment or contributing to a project outside my area of expertise.`,
+    ],
+    ahead: `Moving forward, I hope to carry these lessons into my academic and professional journey. As I continue developing my technical and analytical knowledge, I want to remain open to learning beyond my field and understanding the different contexts in which my knowledge can be applied. These experiences have reminded me that meaningful contributions do not always come from having specialised knowledge in every area, but from being willing to learn, adapt and work with others towards a common goal.`,
+    artefacts: [
+      { src: "assets/images/nie351.jpg", caption: "NIE351 TG04 with NatureMind-ED on the final day of our Krabi trip" },
+      { src: "assets/images/nie301.jpg", caption: "A group photo after conducting our first workshop with City Sprouts" },
+    ],
   },
   {
     id: "dancex",
@@ -178,7 +201,7 @@ const connections = [
   {
     theme: "Bridging business and technology",
     text: `My business background and ICT studies came together most clearly at IFS Capital. Understanding the Balanced Scorecard as a management framework helped me see what the system needed to do, while my technical skills let me build it. ICT381 then showed me the testing and deployment stages I had not reached during the internship, and ANL201 showed me that communicating information clearly is part of creating value from data. [TODO: one sentence on what this means for the kind of professional you want to become.]`,
-    links: ["ifs-bsc", "ict381", "anl201"],
+    links: ["ifs-bsc", "ict381"],
   },
   {
     theme: "Learning beyond my comfort zone",
