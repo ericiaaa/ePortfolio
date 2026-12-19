@@ -90,7 +90,7 @@ const reflections = [
       `Digital Literacy: I applied my ICT knowledge to digitise an existing business process while becoming more aware of the importance of security and responsible handling of information. Beyond developing the application, implementing authentication, access controls and other security measures taught me to consider not only what an application should do, but also how its information should be protected. This broadened my understanding of what it means to develop a responsible and useful digital solution.`,
     ],
     artefacts: [
-      { src: "assets/images/ifs.jpg", caption: "Picture at IFS Capital Limited" },
+      { src: "assets/images/ifs.jpg", caption: "With my colleagues at IFS Capital Limited" },
     ],
   },
   {
