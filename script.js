@@ -222,18 +222,27 @@ const reflections = [
   },
 ];
 
-// ---------- Connections: themes linking reflections (Distinction section) ----------
+// ---------- Connections: themes linking reflections ----------
 
 const connections = [
   {
-    theme: "Bridging business and technology",
-    text: `My business background and ICT studies came together most clearly at IFS Capital. Understanding the Balanced Scorecard as a management framework helped me see what the system needed to do, while my technical skills let me build it. ICT381 then showed me the testing and deployment stages I had not reached during the internship, and ANL201 showed me that communicating information clearly is part of creating value from data. [TODO: one sentence on what this means for the kind of professional you want to become.]`,
+    theme: "Bridging Business and Technology",
+    text: [
+      `My business background and ICT studies came together most clearly during my internship at IFS Capital Limited. Understanding the Balanced Scorecard as a management framework helped me appreciate the purpose behind the system and the needs of the HR team. My ICT knowledge then allowed me to translate those requirements into a working web application. This experience showed me how business understanding and technical capabilities can complement each other when developing practical solutions.`,
+      `My subsequent experience in ICT381 further broadened this understanding. While my internship focused on developing the application, ICT381 introduced me to the wider software development process, particularly testing, automation and deployment. It made me realise that building an application is only one part of delivering a reliable solution. Similarly, ANL201 taught me that working with data does not end with analysis; information also needs to be presented clearly so that others can understand and use it.`,
+      `Together, these experiences shaped my understanding that technology creates value when it addresses an actual need and makes information or processes more useful to its intended users. They also influenced the kind of professional I hope to become: someone who can understand business requirements, apply technical and analytical knowledge, and develop solutions that are both functional and meaningful.`,
+    ],
     links: ["ifs-bsc", "ict-analytics"],
   },
   {
-    theme: "Learning beyond my comfort zone",
-    text: `The same pattern shows up in very different settings: struggling with unfamiliar concepts in ICT246, teaching myself React and PostgreSQL at IFS, and adjusting to a new country and teaching style at Yonsei. Each time, I adjusted my approach instead of waiting for the situation to become familiar. [TODO: one sentence on how the strategy you learned in ICT246 helped you in the later situations.]`,
-    links: ["dancex", "ifs-bsc", "yonsei"],
+    theme: "Learning Beyond My Comfort Zone",
+    text: [
+      `Another connection across my experiences is how I learnt to approach unfamiliar situations. When I first encountered ICT246 Operating Systems, I struggled to understand the concepts during the initial lessons. Instead of allowing that difficulty to discourage me, I revisited the learning materials at my own pace until I became more comfortable with the subject. This taught me that understanding does not always happen immediately, and that I need to identify gaps in my knowledge and take the initiative to address them.`,
+      `I carried this approach into later experiences, although the challenges were different. During my internship at IFS Capital, I had to independently learn React and PostgreSQL because they were technologies I had not previously worked with. Rather than relying only on what I already knew, I researched unfamiliar concepts, experimented with different approaches and learnt through trial and error. At Yonsei, I applied a similar mindset outside the academic setting. When faced with unfamiliar surroundings, language barriers and living independently, I learnt to observe, seek information and work things out for myself.`,
+      `My overseas experiences also helped me become more comfortable interacting with unfamiliar people. During my trip to Krabi, travelling without familiar friends pushed me to initiate conversations and connect with others. This later made me more comfortable approaching interns from different departments during my internship at IFS Capital. At the same time, my experience in Dance(X) KDC reminded me that adapting is not always about learning something new independently. Working with members who had different learning styles and paces required me to adjust how I communicated and guided others.`,
+      `Looking across these experiences, I realised that being adaptable involves more than simply persevering when things become difficult. It also means recognising what is not working, being willing to change my approach and taking responsibility for my own progress. This is a mindset I hope to carry forward as I continue learning and encounter new challenges in my professional life.`,
+    ],
+    links: ["ifs-bsc", "yonsei", "core-curriculum", "dancex"],
   },
 ];
 
