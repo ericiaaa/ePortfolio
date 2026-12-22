@@ -189,3 +189,5 @@ p + p { margin-top: 12px; }
   .hero-photo { max-width: 220px; }
   .modal { padding: 28px 22px; }
 }
+
+.hero h1 { text-transform: uppercase; }
